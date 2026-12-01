@@ -192,7 +192,8 @@ a {
 
 .card-info {
     margin-top: auto;
-    padding: 16px 24px 24px 24px;
+    margin-inline: 24px;
+    padding: 16px 0 24px 0;
     border-top: 2px solid var(--concreto-escuro);
     font-size: 15px;
     font-weight: 600;
